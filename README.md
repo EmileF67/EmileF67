@@ -76,7 +76,7 @@ Le programme qui permet de demander à travers un TUI (Text-based User Interface
 
 Plein de points précis sont pris en compte tel que :
 - Les animaux de compagnie
-- Proposer un retour replis automatiquement
+- Proposer un retour remplis automatiquement
 
 ### Website
 
