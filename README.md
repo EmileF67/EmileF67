@@ -36,8 +36,54 @@ Fan d'informatique depuis tout petit, je me suis orienté dès que possible vers
 
 ## Tuile
 
-Ce projet, réalisé en C++, vise à proposer un semblant d'interface de bureau, tout en étant uniquement basé sur du texte.
+Ce projet, réalisé en C++, vise à proposer un semblant d'interface de bureau, tout en étant uniquement basé sur du texte. Il est encore à ses début, et comporte donc des bugs, et manque de certaines fonctionnalité ou de stabilité dans certains cas.
 
-Pour l'instant, ce projet n'affiche qu'une pseudo barre des tâches tout en haut avec des widgets tel que l'heure ou la consommation de différents composants ; ainsi qu'un gestionnaire de fichier basique.
+Il affiche barre des tâches tout en haut avec des modules tel que l'heure ou la consommation de différents composants, ou encore le Workspace dans lequel on est ainsi que ceux qui sont disponibles.
 
-L'affichage des fenêtres se fait de telle sorte à reproduire le rôle d'un *window manager*. Encore très rudimentaire, il s'apparente à ce qu'*i3* pourrait proposer.
+Deux applications sont disponibles : 
+- Un gestionnaire de fichiers très complet,
+- Un terminal basique.
+
+L'affichage des fenêtres se fait de telle sorte à reproduire le rôle d'un *window manager*. Il recopie le fonctionnement d'**Hyprland**.
+
+
+
+## Asm Sockets
+
+Ce projet et à unique but d'exploration des possibilités du bas niveau. En effet, créé en assembleur x86_64 (Linux), il explore le réseau bas-niveau.
+
+Il est encore en développement.
+
+
+
+## Presidential Clash
+
+C'est un jeu sérieux qui présente le métier de Streamer politique, tout en s'appuyant fortement sur la fonctionnalité du "Fact checking". C'est le fait de vérifier les informations qui nous sont présenter par les médias.
+
+Le but du jeu est d'apprendre à vérifier ses sources lorsqu'on cherche une information... surtout si on compte la présenter à d'autres personnes.
+
+Pour plus d'information, veuillez ob
+
+
+
+## CAN
+
+Projet scolaire simulant une entreprise fictive nommée "Compagnie Alsacienne de Navigation". Cette entreprise propose un service de ferry. Le projet rassemble deux programmes : Un site et un logiciel.
+
+### Software
+
+Le programme qui permet de demander à travers un TUI (Text-based User Interface) des informations d'inscription à un trajet de ferry pour une ou plusieurs personnes.
+
+Plein de points précis sont pris en compte tel que :
+- Les animaux de compagnie
+- Proposer un retour replis automatiquement
+
+### Website
+
+Le site qui permet d'afficher les informations recueillis par l'API qui m'a été fournit par les professeurs de ma formation et que j'héberge sur mon propre serveur.
+
+Il permet de visualiser des informations tel que :
+- Les cartes d'embarquement,
+- Des statistiques en fonction de chaque jour,
+- Des statistiques en fonction de chaque trajet disponible,
+- Des statistiques globales du chiffre d'affaire.
