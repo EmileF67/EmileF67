@@ -62,7 +62,7 @@ C'est un jeu sérieux qui présente le métier de Streamer politique, tout en s'
 
 Le but du jeu est d'apprendre à vérifier ses sources lorsqu'on cherche une information... surtout si on compte la présenter à d'autres personnes.
 
-Pour plus d'information, veuillez ob
+Pour plus d'information, veuillez lire le README.md du projet sur le repository directement.
 
 
 
